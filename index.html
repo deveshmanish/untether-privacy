@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Untether — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
+  h1 { font-size: 1.8rem; } h2 { margin-top: 1.6em; font-size: 1.2rem; }
+  code { background: rgba(127,127,127,.18); padding: 1px 5px; border-radius: 4px; }
+  .muted { opacity: .7; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Untether</h1>
+<p class="muted">Last updated: 2026-06-22</p>
+
+<p>Untether (“the app”) is an on-device developer tool. Your privacy is simple:
+<strong>the app collects no personal data and sends nothing off your device.</strong></p>
+
+<h2>What we collect</h2>
+<p>Nothing. Untether has no analytics, no advertising, no crash reporting, no
+accounts, and no servers. We the developer never receive any information from the app.</p>
+
+<h2>What stays on your device</h2>
+<ul>
+  <li>The app pairs with your device’s own ADB daemon over your local connection.
+      All ADB activity happens locally on your device.</li>
+  <li>A pairing identity (a key pair and certificate) is generated and stored only
+      in the app’s private storage so you don’t have to pair every time.</li>
+  <li>Logs you capture are held in the app and its private cache. They never leave
+      your device unless <strong>you</strong> choose to export or share them, in
+      which case they go only to the destination you pick.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li>Internet / network state — to connect to your device’s own ADB daemon over
+      the local loopback connection.</li>
+  <li>Wi-Fi state / multicast — to discover the Wireless debugging pairing and
+      connect ports on your local network (mDNS/NSD).</li>
+</ul>
+<p>These permissions are used solely for on-device ADB connectivity. The app
+requests no location, contacts, microphone, camera, phone, or storage permissions.</p>
+
+<h2>Children</h2>
+<p>Untether is a developer tool and is not directed at children. It collects no
+data from anyone.</p>
+
+<h2>Changes</h2>
+<p>If this policy ever changes, the updated version will be posted at this URL with
+a new “last updated” date.</p>
+
+<h2>Contact</h2>
+<p>Questions? Contact the developer at: <em>&lt;your contact email&gt;</em>.</p>
+</body>
+</html>
